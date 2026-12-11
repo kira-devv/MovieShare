@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",// caches previous type checks
+    "target": "es2023", // transforms to js specific version
+    "lib": ["ES2023"], // ts types apis
+    "types": ["node"],// importing types for node
+    "skipLibCheck": true,// skip lib type checking like react ...
+
+    /* Bundler mode */
+    "module": "nodenext",// js transformed version
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,// drops non explicit type imports
+    "moduleDetection": "force",
+    "noEmit": true,// ts doesn't generate js
+
+    /* Linting */
+    "noUnusedLocals": true,//report unused local variables
+    "noUnusedParameters": true,//report unused fun param
+    "erasableSyntaxOnly": true,// rejects ts syntax that cannot be stript
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["vite.config.ts"]// applies to Vite configuration file
+}

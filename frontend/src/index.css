@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box;
+}
+
+/* Hide scrollbar */
+.hide-scrollbar {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE/Edge */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+}
+
+.minimal-scrollbar {
+
+    scrollbar-width: thin;
+    scrollbar-color: #621b18 transparent;
+}

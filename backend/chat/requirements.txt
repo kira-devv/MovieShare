@@ -1,0 +1,6 @@
+fastapi==0.115.2
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+asyncpg==0.29.0
+httpx
+pyjwt==2.9.0

@@ -1,0 +1,9 @@
+FROM maven:latest
+
+COPY app/ /app/
+
+RUN mkdir -p /app/uploads
+
+WORKDIR /app
+
+CMD ["mvn", "clean", "spring-boot:run"]

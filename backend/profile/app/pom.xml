@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- inherits configuration properties from spring boot parent pom file -->
+	<!-- this removes the need to specify the version of each dependency in this pom -->
+	<parent>
+		<!-- only one parent pom can be specified -->
+		<!-- other parent poms go under dependencyManagement tag -->
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-parent</artifactId>
+		<version>4.1.0</version>
+		<!-- this tag indicates the location of the parent pom file -->
+		<relativePath/> <!-- lookup parent pom from repository not from local filesystem -->
+	</parent>
+
+	<groupId>com.movieshare</groupId>
+	<artifactId>profile</artifactId>
+	<version>1.0</version>
+
+	<!-- define the java version and spring cloud version to be used throughout the project as variables -->
+	<properties>
+		<java.version>17</java.version>
+		<spring-cloud.version>2025.1.2</spring-cloud.version>
+	</properties>
+	
+	<!-- define the dependencies for the project -->
+	<dependencies>
+		<!-- pulls spring data jpa dependencies. eg: spring-data-jpa, hibernate, etc. -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-data-jpa</artifactId>
+		</dependency>
+		<!-- pulls spring security dependencies. eg: spring-security-core, spring-security-config, etc. -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-security</artifactId>
+		</dependency>
+		<!-- pulls spring validation dependencies. eg: spring-validation, Bean Validation API, etc. -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-validation</artifactId>
+		</dependency>
+		<!-- pulls spring webmvc dependencies. eg: spring-webmvc, spring-core, etc. -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-webmvc</artifactId>
+		</dependency>
+
+		<!-- database driver for postgresql -->
+		<dependency>
+			<groupId>org.postgresql</groupId>
+			<artifactId>postgresql</artifactId>
+			<scope>runtime</scope>
+		</dependency>
+		<!-- OpenFeign dependencies for http clients to send requests to other services and external APIs -->
+		<dependency>
+			<groupId>org.springframework.cloud</groupId>
+			<artifactId>spring-cloud-starter-openfeign</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>io.jsonwebtoken</groupId>
+			<artifactId>jjwt-api</artifactId>
+			<version>0.13.0</version>
+		</dependency>
+		<dependency>
+			<groupId>io.jsonwebtoken</groupId>
+			<artifactId>jjwt-impl</artifactId>
+			<version>0.13.0</version>
+			<scope>runtime</scope>
+		</dependency>
+		<dependency>
+			<groupId>io.jsonwebtoken</groupId>
+			<artifactId>jjwt-jackson</artifactId>
+			<version>0.13.0</version>
+			<scope>runtime</scope>
+		</dependency>
+	</dependencies>
+
+	<!-- Manage the versions of the spring-cloud dependencies -->
+	<dependencyManagement>
+		<dependencies>
+			<!-- manage the versions of the spring-cloud dependencies -->
+			<!-- adds the spring-cloud-dependencies bom -->
+			<dependency>
+				<groupId>org.springframework.cloud</groupId>
+				<artifactId>spring-cloud-dependencies</artifactId>
+				<version>${spring-cloud.version}</version>
+				<type>pom</type>
+				<!-- scope -->
+				<scope>import</scope> 
+			</dependency>
+		</dependencies>
+  	</dependencyManagement>
+
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-maven-plugin</artifactId>
+			</plugin>
+		</plugins>
+	</build>
+
+</project>

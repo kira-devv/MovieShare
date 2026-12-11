@@ -1,0 +1,31 @@
+jwt:
+  secret: ${JWT_ACCESS_SECRET}
+spring:
+  application:
+    name: profile
+  datasource:
+    url: jdbc:postgresql://profile-db:5432/profile
+    username: ${PROFILE_DB_USERNAME}
+    password: ${PROFILE_DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 10MB
+tmdb:
+  url: https://api.themoviedb.org
+  auth:
+    token: ${TMDB_TOKEN}
+review-service:
+  url: http://reviews:3000/api/reviews
+internal:
+  api:
+    key: ${INTERNAL_API_KEY}
+   
+  
