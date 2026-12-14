@@ -6,11 +6,11 @@
 
 | Member | Responsible for |
 |---|---|
-| **ahalaoui** (Ahmed Alaoui) | Authentication: sign up / log in, Google OAuth, 2FA, password reset |
-| **asalaoui** (Asmae Alaoui) | Home page: movie discovery, search and filters |
-| **eabourao** (Elias) | Profile: user profiles, favorites and statistics |
-| **Elliot** (Mahdi) | Chat: friends and real-time chat |
-| **aferryat** (Adil) | AI: the AI Discovery assistant (Gemini) |
+| **ahalaoui** | Authentication: sign up / log in, Google OAuth, 2FA, password reset |
+| **asalaoui**  | Home page: movie discovery, search and filters |
+| **eabourao** | Profile: user profiles, favorites and statistics |
+| **Elliot** | Chat: friends and real-time chat |
+| **aferryat** | AI: the AI Discovery assistant (Gemini) |
 
 **MovieShare** is a social web app for movie lovers. Discover movies, rate and review them, build a profile with your favorite movies, actors and directors, chat with your friends in real time, and ask an AI assistant for recommendations.
 
